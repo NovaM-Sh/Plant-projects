@@ -1,0 +1,72 @@
+.plant-card {
+  width: 420px;
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.plant-title {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 22px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.water {
+  background: #eef6ff;
+}
+
+.light {
+  background: #fff8ea;
+}
+
+.icon {
+  font-size: 55px;
+}
+
+.label {
+  color: #555;
+  font-size: 20px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.water .value {
+  color: #1877f2;
+}
+
+.light .value {
+  color: #28a745;
+}
+
+.days {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #666;
+  font-size: 22px;
+}
+
+.days span:last-child {
+  color: green;
+  font-weight: bold;
+}
